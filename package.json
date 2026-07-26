@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/is-string",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "A type guard for primitive strings.",
   "keywords": [
     "is",
