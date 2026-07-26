@@ -6,6 +6,7 @@ Check for primitive strings and narrow unknown values to `string`. Boxed
 ```ts
 import { isString } from "@lucid-softworks/is-string";
 
+const value: unknown = "hello";
 if (isString(value)) {
   value.toUpperCase();
 }
